@@ -1,0 +1,7 @@
+build/
+*.class
+.DS_Store
+*.iml
+.idea/
+nbbuild/
+dist/
